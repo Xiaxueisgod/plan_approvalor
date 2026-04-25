@@ -1,0 +1,16 @@
+资产清单
+
+项目编号 | 船舶功能和系统 | 系统 | 设备 | 系统类别 | 品牌/制造商 | 型号/类型 | 唯一标识符 | 操作系统 | 固件 | 软件和版本 | 部署位置 | 所属安全区域 | 功能和目的的描述 | 物理接口 | 支持的通信协议 | 更新记录
+
+1 | 推进系统 | 主推进控制系统 | 控制器 | 控制系统 | Maker A | Type A | PROP-001 | Linux 5.10 Patch 1 | Firmware 1.0 | App 2.0 | 集控室 | 控制区 | 推进控制 | RJ45 | Modbus TCP | 2026-01-01
+2 | 操舵系统 | 舵机系统 | 控制单元 | 控制系统 | Maker B | Type B | STR-001 | RTOS Version 3 Patch 2 | Firmware 2.0 | Control 1.1 | 舵机舱 | 控制区 | 操舵控制 | RJ45 | CAN | 2026-01-01
+3 | 锚泊和系泊系统 | 锚机系统 | 监控终端 | 监控系统 | Maker C | Type C | ANC-001 | Windows 10 Patch KB001 | Firmware 1.2 | Monitor 1.0 | 甲板控制站 | 监控区 | 锚泊和系泊监控 | RJ45 | TCP/IP | 2026-01-01
+4 | 发电和配电系统 | 电力管理系统 | PMS 服务器 | 控制系统 | Maker D | Type D | PMS-001 | Linux 5.15 Patch 2 | Firmware 3.0 | PMS 4.0 | 机舱控制室 | 控制区 | 发电和配电管理 | RJ45 | IEC 61850 | 2026-01-01
+5 | 火灾探测和灭火系统 | 火警系统 | 火警控制板 | 安全系统 | Maker E | Type E | FIRE-001 | Embedded OS 1.0 Patch 1 | Firmware 1.5 | Fire 2.1 | 驾驶室 | 安全区 | 火灾探测和灭火控制 | RS485 | Modbus RTU | 2026-01-01
+6 | 舱底水和压载水系统 | 压载水系统 | PLC | 控制系统 | Maker F | Type F | BAL-001 | RTOS 2.0 Patch 1 | Firmware 2.4 | Ballast 3.2 | 机舱 | 控制区 | 舱底水和压载水控制 | RJ45 | Profinet | 2026-01-01
+7 | 装载计算机系统 | 装载计算机 | 工作站 | 信息系统 | Maker G | Type G | LOAD-001 | Windows 11 Patch KB002 | Firmware 1.0 | Loading 5.0 | 货控室 | 信息区 | 装载计算 | RJ45 | HTTPS | 2026-01-01
+8 | 水密完整性和进水探测系统 | 进水探测系统 | 报警模块 | 安全系统 | Maker H | Type H | WTD-001 | Embedded OS 1.1 Patch 1 | Firmware 1.8 | Alarm 1.0 | 舱室 | 安全区 | 水密完整性和进水探测 | RS485 | NMEA | 2026-01-01
+9 | 照明系统 | 应急照明和航行灯 | 控制器 | 安全系统 | Maker I | Type I | LGT-001 | RTOS 1.0 Patch 1 | Firmware 1.1 | Light 1.0 | 配电间 | 安全区 | 应急照明、低位照明、航行灯控制 | RJ45 | TCP/IP | 2026-01-01
+10 | 提供安全功能的 CBS | 应急切断系统、货物安全系统、压力容器安全系统、气体探测系统 | 安全 PLC | 安全系统 | Maker J | Type J | SAFE-001 | Safety OS 1.0 Patch 1 | Firmware 4.0 | Safety 2.0 | 货控室 | 安全区 | 安全功能控制 | RJ45 | Profisafe | 2026-01-01
+11 | 法规要求的航行系统 | 雷达、ECDIS、AIS | 航行工作站 | 航行系统 | Maker K | Type K | NAV-001 | Windows 10 Patch KB003 | Firmware 2.2 | Nav 6.0 | 驾驶室 | 航行区 | 航行支持 | RJ45 | NMEA 0183 | 2026-01-01
+12 | 内部和外部通信系统 | GMDSS、内部通信、外部通信 | 通信终端 | 通信系统 | Maker L | Type L | COM-001 | Linux 5.4 Patch 1 | Firmware 2.3 | Comm 3.0 | 驾驶室 | 通信区 | 内部和外部通信 | RJ45 | SIP | 2026-01-01

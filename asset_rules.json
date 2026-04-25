@@ -1,0 +1,84 @@
+{
+  "version": "2026-04-26",
+  "system_scope": [
+    {
+      "id": "propulsion",
+      "name": "推进系统",
+      "aliases": ["推进系统", "推进控制", "主推进", "propulsion system", "main propulsion"]
+    },
+    {
+      "id": "steering",
+      "name": "操舵系统",
+      "aliases": ["操舵系统", "舵机系统", "转舵系统", "steering system", "steering gear"]
+    },
+    {
+      "id": "anchoring_mooring",
+      "name": "锚泊和系泊系统",
+      "aliases": ["锚泊和系泊系统", "锚泊系统", "系泊系统", "anchoring system", "mooring system"]
+    },
+    {
+      "id": "power_generation_distribution",
+      "name": "发电和配电系统",
+      "aliases": ["发电和配电系统", "发电系统", "配电系统", "电力系统", "power generation", "power distribution"]
+    },
+    {
+      "id": "fire_detection_extinguishing",
+      "name": "火灾探测和灭火系统",
+      "aliases": ["火灾探测和灭火系统", "火灾探测系统", "灭火系统", "火警系统", "fire detection", "fire extinguishing"]
+    },
+    {
+      "id": "bilge_ballast",
+      "name": "舱底水和压载水系统",
+      "aliases": ["舱底水和压载水系统", "舱底水系统", "压载水系统", "bilge system", "ballast system"]
+    },
+    {
+      "id": "loading_computer",
+      "name": "装载计算机系统",
+      "aliases": ["装载计算机系统", "装载计算机", "装载仪", "loading computer", "loading instrument"]
+    },
+    {
+      "id": "watertight_flooding_detection",
+      "name": "水密完整性和进水探测系统",
+      "aliases": ["水密完整性和进水探测系统", "水密完整性", "进水探测", "water ingress detection", "watertight integrity"]
+    },
+    {
+      "id": "lighting",
+      "name": "照明系统",
+      "aliases": ["照明系统", "应急照明", "低位照明", "航行灯", "lighting system", "emergency lighting", "navigation light"]
+    },
+    {
+      "id": "safety_cbs",
+      "name": "提供安全功能的 CBS",
+      "aliases": ["应急切断系统", "货物安全系统", "压力容器安全系统", "气体探测系统", "安全功能", "emergency shutdown", "cargo safety", "gas detection", "safety system"]
+    },
+    {
+      "id": "navigation",
+      "name": "法规要求的航行系统",
+      "aliases": ["航行系统", "导航系统", "雷达", "电子海图", "ECDIS", "AIS", "navigation system", "radar"]
+    },
+    {
+      "id": "communication",
+      "name": "内部和外部通信系统",
+      "aliases": ["内部和外部通信系统", "内部通信", "外部通信", "通信系统", "GMDSS", "communication system", "internal communication", "external communication"]
+    }
+  ],
+  "inventory_fields": [
+    {"id": "item_no", "name": "项目编号", "aliases": ["项目编号", "序号", "编号", "item no", "item number"]},
+    {"id": "ship_function_system", "name": "船舶功能和系统", "aliases": ["船舶功能和系统", "船舶功能", "功能和系统", "ship function", "ship system"]},
+    {"id": "system", "name": "系统", "aliases": ["系统", "system"]},
+    {"id": "equipment", "name": "设备", "aliases": ["设备", "装置", "equipment", "device"]},
+    {"id": "system_category", "name": "系统类别", "aliases": ["系统类别", "类别", "system category", "category"]},
+    {"id": "manufacturer", "name": "品牌/制造商", "aliases": ["品牌", "制造商", "厂家", "brand", "manufacturer", "vendor"]},
+    {"id": "model_type", "name": "型号/类型", "aliases": ["型号", "类型", "型号/类型", "model", "type"]},
+    {"id": "unique_id", "name": "唯一标识符", "aliases": ["唯一标识符", "唯一标识", "资产编号", "unique id", "identifier"]},
+    {"id": "os", "name": "操作系统-含版本和补丁信息", "aliases": ["操作系统", "系统版本", "补丁", "operating system", "os version", "patch"]},
+    {"id": "firmware", "name": "固件-含版本和补丁信息", "aliases": ["固件", "固件版本", "firmware", "firmware version"]},
+    {"id": "software", "name": "软件和版本", "aliases": ["软件和版本", "软件版本", "应用软件", "software", "software version"]},
+    {"id": "location", "name": "部署位置", "aliases": ["部署位置", "安装位置", "位置", "location", "installed location"]},
+    {"id": "security_zone", "name": "所属安全区域", "aliases": ["所属安全区域", "安全区域", "网络安全区域", "security zone", "network zone"]},
+    {"id": "function_purpose", "name": "功能和目的的描述", "aliases": ["功能和目的", "功能描述", "用途", "purpose", "function description"]},
+    {"id": "physical_interface", "name": "物理接口", "aliases": ["物理接口", "接口", "physical interface", "interface"]},
+    {"id": "communication_protocol", "name": "支持的通信协议", "aliases": ["支持的通信协议", "通信协议", "协议", "communication protocol", "protocol"]},
+    {"id": "update_record", "name": "更新记录", "aliases": ["更新记录", "维护记录", "变更记录", "update record", "change record"]}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "provider": "ollama",
+  "endpoint": "http://127.0.0.1:11434/api/chat",
+  "model": "qwen2.5:7b",
+  "timeout_seconds": 60,
+  "max_text_chars": 6000
+}

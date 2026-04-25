@@ -1,0 +1,152 @@
+{
+  "version": "2026-04-25",
+  "notes": "Initial rule set based on the provided Cyber Security additional notation requirements. Date fields are ready for future rule revisions.",
+  "rules": [
+    {
+      "id": "M",
+      "label": "Cyber Security(M)",
+      "effective_from": "1900-01-01",
+      "effective_to": null,
+      "required_documents": [
+        "risk_management_system",
+        "asset_inventory",
+        "network_topology"
+      ]
+    },
+    {
+      "id": "P_SL0",
+      "label": "Cyber Security(P[SL0])",
+      "effective_from": "1900-01-01",
+      "effective_to": null,
+      "required_documents": [
+        "approved_product_drawings",
+        "asset_inventory",
+        "network_topology",
+        "cyber_security_design_description",
+        "cyber_security_test_program",
+        "cyber_security_management_plan"
+      ],
+      "conditional_documents": [
+        {
+          "id": "cbs_exemption_risk_assessment",
+          "condition": "如有免除网络要求的 CBS"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Cyber Security(B)",
+      "effective_from": "1900-01-01",
+      "effective_to": null,
+      "required_documents": [
+        "asset_inventory",
+        "network_topology",
+        "cyber_risk_assessment_report",
+        "cyber_security_management_plan",
+        "cyber_security_test_program"
+      ]
+    }
+  ],
+  "documents": {
+    "risk_management_system": {
+      "name": "船舶网络风险管理体系文件",
+      "aliases": [
+        "船舶网络风险管理体系文件",
+        "网络风险管理体系文件",
+        "风险管理体系文件",
+        "cyber risk management system",
+        "network risk management system"
+      ]
+    },
+    "asset_inventory": {
+      "name": "船舶资产清单",
+      "aliases": [
+        "船舶资产清单",
+        "资产清单",
+        "网络资产清单",
+        "cyber asset inventory",
+        "ship asset inventory",
+        "asset inventory"
+      ]
+    },
+    "network_topology": {
+      "name": "船舶网络拓扑图",
+      "aliases": [
+        "船舶网络拓扑图",
+        "网络拓扑图",
+        "拓扑图",
+        "network topology",
+        "network topology diagram",
+        "cyber network topology"
+      ]
+    },
+    "approved_product_drawings": {
+      "name": "已批准的产品图纸",
+      "aliases": [
+        "已批准的产品图纸",
+        "批准的产品图纸",
+        "产品图纸",
+        "approved product drawings",
+        "approved product drawing",
+        "product drawings"
+      ]
+    },
+    "cyber_security_design_description": {
+      "name": "船舶网络安全设计说明书",
+      "aliases": [
+        "船舶网络安全设计说明书",
+        "网络安全设计说明书",
+        "网络安全设计说明",
+        "cyber security design description",
+        "cybersecurity design description",
+        "network security design description"
+      ]
+    },
+    "cyber_security_test_program": {
+      "name": "船舶网络安全测试大纲",
+      "aliases": [
+        "船舶网络安全测试大纲",
+        "网络安全测试大纲",
+        "测试大纲",
+        "cyber security test program",
+        "cybersecurity test program",
+        "network security test program",
+        "test program"
+      ]
+    },
+    "cyber_security_management_plan": {
+      "name": "船舶网络安全管理计划",
+      "aliases": [
+        "船舶网络安全管理计划",
+        "网络安全管理计划",
+        "安全管理计划",
+        "cyber security management plan",
+        "cybersecurity management plan",
+        "network security management plan"
+      ]
+    },
+    "cbs_exemption_risk_assessment": {
+      "name": "免除网络要求的 CBS 清单及其风险评估报告",
+      "aliases": [
+        "免除网络要求的 CBS 清单及其风险评估报告",
+        "免除网络要求的CBS清单及其风险评估报告",
+        "CBS 清单及其风险评估报告",
+        "CBS清单及其风险评估报告",
+        "免除网络要求",
+        "cbs exemption risk assessment",
+        "exempted cbs list",
+        "risk assessment report for cbs exemption"
+      ]
+    },
+    "cyber_risk_assessment_report": {
+      "name": "船舶网络风险评估报告",
+      "aliases": [
+        "船舶网络风险评估报告",
+        "网络风险评估报告",
+        "风险评估报告",
+        "cyber risk assessment report",
+        "network risk assessment report"
+      ]
+    }
+  }
+}
