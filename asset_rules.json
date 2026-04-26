@@ -4,81 +4,81 @@
     {
       "id": "propulsion",
       "name": "推进系统",
-      "aliases": ["推进系统", "推进控制", "主推进", "propulsion system", "main propulsion"]
+      "aliases": ["推进系统", "推进控制", "主推进", "主机遥控", "主机控制", "推进装置", "推进控制系统", "推进自动化", "propulsion system", "main propulsion", "propulsion control", "main engine control", "main engine remote control", "m/e remote control", "me remote control"]
     },
     {
       "id": "steering",
       "name": "操舵系统",
-      "aliases": ["操舵系统", "舵机系统", "转舵系统", "steering system", "steering gear"]
+      "aliases": ["操舵系统", "舵机系统", "转舵系统", "舵机控制", "操舵控制系统", "steering system", "steering gear", "steering gear system", "steering control", "rudder control"]
     },
     {
       "id": "anchoring_mooring",
       "name": "锚泊和系泊系统",
-      "aliases": ["锚泊和系泊系统", "锚泊系统", "系泊系统", "anchoring system", "mooring system"]
+      "aliases": ["锚泊和系泊系统", "锚泊系统", "系泊系统", "锚机", "绞缆机", "系泊绞车", "anchor winch", "windlass", "mooring winch", "anchoring system", "mooring system", "anchoring and mooring"]
     },
     {
       "id": "power_generation_distribution",
       "name": "发电和配电系统",
-      "aliases": ["发电和配电系统", "发电系统", "配电系统", "电力系统", "power generation", "power distribution"]
+      "aliases": ["发电和配电系统", "发电系统", "配电系统", "电力系统", "主配电板", "应急配电板", "发电机控制", "电站管理", "电力管理系统", "power generation", "power distribution", "power management", "power management system", "pms", "main switchboard", "msb", "emergency switchboard", "esb", "generator control"]
     },
     {
       "id": "fire_detection_extinguishing",
       "name": "火灾探测和灭火系统",
-      "aliases": ["火灾探测和灭火系统", "火灾探测系统", "灭火系统", "火警系统", "fire detection", "fire extinguishing"]
+      "aliases": ["火灾探测和灭火系统", "火灾探测系统", "灭火系统", "火警系统", "火灾报警", "固定灭火", "消防系统", "fire detection", "fire extinguishing", "fire alarm", "fire fighting", "fixed fire extinguishing", "f&g", "fire and gas"]
     },
     {
       "id": "bilge_ballast",
       "name": "舱底水和压载水系统",
-      "aliases": ["舱底水和压载水系统", "舱底水系统", "压载水系统", "bilge system", "ballast system"]
+      "aliases": ["舱底水和压载水系统", "舱底水系统", "压载水系统", "舱底泵", "压载泵", "压载水管理", "bilge system", "ballast system", "bilge water", "ballast water", "ballast water management", "bwm", "bilge and ballast"]
     },
     {
       "id": "loading_computer",
       "name": "装载计算机系统",
-      "aliases": ["装载计算机系统", "装载计算机", "装载仪", "loading computer", "loading instrument"]
+      "aliases": ["装载计算机系统", "装载计算机", "装载仪", "装载计算", "稳性计算", "loading computer", "loading instrument", "loading calculator", "loading calculation", "stability computer", "loadicator"]
     },
     {
       "id": "watertight_flooding_detection",
       "name": "水密完整性和进水探测系统",
-      "aliases": ["水密完整性和进水探测系统", "水密完整性", "进水探测", "water ingress detection", "watertight integrity"]
+      "aliases": ["水密完整性和进水探测系统", "水密完整性", "进水探测", "进水报警", "舱室进水", "水密门", "water ingress detection", "watertight integrity", "water ingress alarm", "flooding detection", "watertight door"]
     },
     {
       "id": "lighting",
       "name": "照明系统",
-      "aliases": ["照明系统", "应急照明", "低位照明", "航行灯", "lighting system", "emergency lighting", "navigation light"]
+      "aliases": ["照明系统", "应急照明", "低位照明", "航行灯", "信号灯", "照明控制", "lighting system", "emergency lighting", "low location lighting", "lll", "navigation light", "navigation lights", "signal light", "lighting control"]
     },
     {
       "id": "safety_cbs",
       "name": "提供安全功能的 CBS",
-      "aliases": ["应急切断系统", "货物安全系统", "压力容器安全系统", "气体探测系统", "安全功能", "emergency shutdown", "cargo safety", "gas detection", "safety system"]
+      "aliases": ["应急切断系统", "货物安全系统", "压力容器安全系统", "气体探测系统", "安全功能", "安全系统", "ESD", "紧急停车", "紧急切断", "货控系统", "货物控制", "emergency shutdown", "emergency stop", "esd", "cargo safety", "cargo control", "gas detection", "gas detector", "pressure vessel safety", "safety system", "safety cbs"]
     },
     {
       "id": "navigation",
       "name": "法规要求的航行系统",
-      "aliases": ["航行系统", "导航系统", "雷达", "电子海图", "ECDIS", "AIS", "navigation system", "radar"]
+      "aliases": ["航行系统", "导航系统", "雷达", "电子海图", "综合导航", "航行设备", "自动舵", "GPS", "北斗", "罗经", "测深仪", "ECDIS", "AIS", "BNWAS", "VDR", "navigation system", "radar", "integrated navigation", "ins", "autopilot", "gyro compass", "echo sounder"]
     },
     {
       "id": "communication",
       "name": "内部和外部通信系统",
-      "aliases": ["内部和外部通信系统", "内部通信", "外部通信", "通信系统", "GMDSS", "communication system", "internal communication", "external communication"]
+      "aliases": ["内部和外部通信系统", "内部通信", "外部通信", "通信系统", "船内通信", "无线电通信", "卫星通信", "电话系统", "公共广播", "GMDSS", "VHF", "MF/HF", "communication system", "internal communication", "external communication", "radio communication", "satellite communication", "pa system", "telephone system"]
     }
   ],
   "inventory_fields": [
-    {"id": "item_no", "name": "项目编号", "aliases": ["项目编号", "序号", "编号", "item no", "item number"]},
-    {"id": "ship_function_system", "name": "船舶功能和系统", "aliases": ["船舶功能和系统", "船舶功能", "功能和系统", "ship function", "ship system"]},
-    {"id": "system", "name": "系统", "aliases": ["系统", "system"]},
-    {"id": "equipment", "name": "设备", "aliases": ["设备", "装置", "equipment", "device"]},
-    {"id": "system_category", "name": "系统类别", "aliases": ["系统类别", "类别", "system category", "category"]},
-    {"id": "manufacturer", "name": "品牌/制造商", "aliases": ["品牌", "制造商", "厂家", "brand", "manufacturer", "vendor"]},
-    {"id": "model_type", "name": "型号/类型", "aliases": ["型号", "类型", "型号/类型", "model", "type"]},
-    {"id": "unique_id", "name": "唯一标识符", "aliases": ["唯一标识符", "唯一标识", "资产编号", "unique id", "identifier"]},
-    {"id": "os", "name": "操作系统-含版本和补丁信息", "aliases": ["操作系统", "系统版本", "补丁", "operating system", "os version", "patch"]},
-    {"id": "firmware", "name": "固件-含版本和补丁信息", "aliases": ["固件", "固件版本", "firmware", "firmware version"]},
-    {"id": "software", "name": "软件和版本", "aliases": ["软件和版本", "软件版本", "应用软件", "software", "software version"]},
-    {"id": "location", "name": "部署位置", "aliases": ["部署位置", "安装位置", "位置", "location", "installed location"]},
-    {"id": "security_zone", "name": "所属安全区域", "aliases": ["所属安全区域", "安全区域", "网络安全区域", "security zone", "network zone"]},
-    {"id": "function_purpose", "name": "功能和目的的描述", "aliases": ["功能和目的", "功能描述", "用途", "purpose", "function description"]},
-    {"id": "physical_interface", "name": "物理接口", "aliases": ["物理接口", "接口", "physical interface", "interface"]},
-    {"id": "communication_protocol", "name": "支持的通信协议", "aliases": ["支持的通信协议", "通信协议", "协议", "communication protocol", "protocol"]},
-    {"id": "update_record", "name": "更新记录", "aliases": ["更新记录", "维护记录", "变更记录", "update record", "change record"]}
+    {"id": "item_no", "name": "项目编号", "aliases": ["项目编号", "序号", "编号", "资产序号", "条目编号", "item no", "item number", "no.", "no", "index"]},
+    {"id": "ship_function_system", "name": "船舶功能和系统", "aliases": ["船舶功能和系统", "船舶功能", "功能和系统", "船舶系统", "功能系统", "ship functions and systems", "ship function and system", "ship functions & systems", "ship function & system", "ship function", "ship system"]},
+    {"id": "system", "name": "系统", "aliases": ["系统", "系统名称", "所属系统", "system", "system name"]},
+    {"id": "equipment", "name": "设备", "aliases": ["设备", "装置", "设备名称", "资产名称", "equipment", "device", "asset", "asset name", "equipment name"]},
+    {"id": "system_category", "name": "系统类别", "aliases": ["系统类别", "系统分类", "类别", "设备类别", "CBS类别", "cbs category", "system category", "category", "type of system"]},
+    {"id": "manufacturer", "name": "品牌/制造商", "aliases": ["品牌/厂家", "品牌/制造商", "品牌", "制造商", "厂家", "供应商", "生产商", "厂牌", "brand/manufacturer", "brand manufacturer", "brand", "manufacturer", "vendor", "maker", "supplier", "oem"]},
+    {"id": "model_type", "name": "型号/类型", "aliases": ["型号", "类型", "型号/类型", "规格型号", "设备型号", "model/type", "model type", "model", "type", "model no", "model number"]},
+    {"id": "unique_id", "name": "唯一标识符", "aliases": ["唯一识别号", "唯一标识符", "唯一标识", "资产编号", "设备编号", "序列号", "标签号", "位号", "unique identifier", "unique id", "identifier", "asset id", "equipment id", "serial number", "s/n", "tag no"]},
+    {"id": "os", "name": "操作系统-含版本和补丁信息", "aliases": ["操作系统版本和补丁", "操作系统-含版本和补丁信息", "操作系统", "系统版本", "补丁", "补丁信息", "补丁版本", "operating system version and patch", "operating system", "os version and patch level included", "os version", "patch level", "OS", "os"]},
+    {"id": "firmware", "name": "固件-含版本和补丁信息", "aliases": ["固件-版本和补丁", "固件-含版本和补丁信息", "固件", "固件版本", "固件补丁", "firmware version and patch", "firmware version and patch level included", "firmware", "firmware version", "fw", "fw version", "f/w"]},
+    {"id": "software", "name": "软件和版本", "aliases": ["软件和版本", "软件版本", "应用软件", "程序版本", "控制软件", "software and version", "software", "software version", "sw", "sw version", "application software", "program version"]},
+    {"id": "location", "name": "部署位置", "aliases": ["位置", "部署位置", "安装位置", "所在位置", "安装处所", "舱室", "location", "installed location", "installation location", "place", "space"]},
+    {"id": "security_zone", "name": "所属安全区域", "aliases": ["所属安全区域", "安全区域", "网络安全区域", "安全域", "网络区域", "区域划分", "security zone", "network zone", "zone", "security domain"]},
+    {"id": "function_purpose", "name": "功能和目的的描述", "aliases": ["功能/目的的描述", "功能和目的", "功能描述", "用途", "功能", "目的", "说明", "描述", "short description functionality purpose", "functionality purpose", "purpose", "function description", "function", "description", "intended use"]},
+    {"id": "physical_interface", "name": "物理接口", "aliases": ["物理接口", "接口", "端口", "网口", "串口", "以太网口", "physical interface", "interface", "port", "ethernet", "serial port", "rs485", "rs-485", "rs232", "rs-232"]},
+    {"id": "communication_protocol", "name": "支持的通信协议", "aliases": ["支持的通讯协议", "支持的通信协议", "通讯协议", "通信协议", "协议", "网络协议", "supported communication protocols", "supported communication protocol", "communication protocols", "communication protocol", "protocol", "modbus", "tcp/ip", "udp", "nmea", "can", "profinet", "opc", "opc ua"]},
+    {"id": "update_record", "name": "更新记录", "aliases": ["更新记录", "维护记录", "变更记录", "升级记录", "补丁记录", "版本记录", "update record", "change record", "maintenance record", "upgrade record", "revision history", "version history"]}
   ]
 }
